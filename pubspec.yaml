@@ -1,0 +1,18 @@
+name: flutter_support_ticket_app
+description: Flutter support ticket tracker UI — portfolio project by Simant Dhakal (December 2026).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
